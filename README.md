@@ -1,4 +1,4 @@
-![github banner.png](github%20banner.png)
+![github_banner.png](github_banner.png)
 
 <h1 align="center">Hi there 👋, I'm Darvin</h1>
 
