@@ -35,10 +35,10 @@ Welcome to my GitHub! I'm passionate about Building scalable and secure cloud in
 - **Java AI Backend:** LangChain4j, Spring Boot AI and Amazon Bedrock
 - **Data Management:** SQL/NoSQL, RDBMS, MongoDB, Amazon DynamoDB
 - **Build Tools:** Maven, Gradle, CI/CD, Bash/Shell Scripting & Automation
-- **Cloud Platforms:** Core AWS services, AI & Cloud-Native Security, Security compliance and encryption enforcement
-- **Infrastructure as Code**: Terraform, Policy as Code (Checkov), Implementing Service Control Policies, Stack drift detection and automated remediation, Infrastructure monitoring and alerting
+- **Cloud Platforms:** Core AWS services, AI & Cloud-Native Security, Governance, Risk, and Compliance
+- **Infrastructure as Code**: Terraform, Policy as Code (Checkov, Open Policy Agent), Implementing Service Control Policies, Stack drift detection and automated remediation, Infrastructure monitoring and alerting
 - **Messaging:** SNS, SQS, EventBridge
-- **Observability & Monitoring**: CloudWatch, X-Ray, Application Signals, and distributed tracing
+- **Observability & Monitoring**: CloudWatch, CloudTrail, X-Ray, Application Signals, and distributed tracing
 - **Architecture:** Microservices, Containerization, Serverless, Distributed Systems (Event-Driven)
 
 ---
