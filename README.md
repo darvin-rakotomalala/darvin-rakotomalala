@@ -34,8 +34,8 @@ Welcome to my GitHub! I'm passionate about Building scalable and secure cloud in
 - **Frameworks:** Spring Boot 3+
 - **Java AI Backend:** LangChain4j, Spring Boot AI and Amazon Bedrock
 - **Data Management:** SQL/NoSQL, RDBMS, MongoDB, Amazon DynamoDB
-- **Build Tools:** Maven, Gradle, CI/CD, Bash/Shell Scripting & Automation
-- **Cloud Platforms:** Core AWS services, AI & Cloud-Native Security, Governance, Risk, and Compliance
+- **Build Tools:** Maven, Gradle, CI/CD pipeline automation, Bash/Shell Scripting & Automation
+- **Cloud Platforms:** Core AWS services, AI & Cloud-Native Security, Security compliance and encryption enforcement
 - **Infrastructure as Code**: Terraform, Policy as Code (Checkov, Open Policy Agent), Implementing Service Control Policies, Stack drift detection and automated remediation, Infrastructure monitoring and alerting
 - **Messaging:** SNS, SQS, EventBridge
 - **Observability & Monitoring**: CloudWatch, CloudTrail, X-Ray, Application Signals, and distributed tracing
@@ -70,7 +70,7 @@ Welcome to my GitHub! I'm passionate about Building scalable and secure cloud in
 
 ## 📬 Let's Connect
 
-Have a **Java Spring Boot** or **AWS infrastructure** or **both** project in mind? Get in touch and let's discuss how I
+Have an **AWS infrastructure** or **Java Spring Boot** or **both** project in mind? Get in touch and let's discuss how I
 can help.
 
 - 🌐 [cloudwithdarvin.com](https://cloudwithdarvin.com)
