@@ -3,7 +3,7 @@
 <h1 align="center">Hi there 👋, I'm Darvin</h1>
 
 <p align="center">
-  <i>AWS Cloud Engineer · AI integration & Cloud-Native Security · Senior Java Backend Developer</i>
+  <i>AWS Cloud Engineer · Cloud Security · Senior Java Backend Developer</i>
 </p>
 
 <p align="center">
@@ -16,30 +16,29 @@
 
 ## 👨‍💻 About Me
 
-Welcome to my GitHub! I'm passionate about Building scalable and secure cloud infrastructure, implementing robust monitoring solutions, designing enterprise-grade architectures and AI set up on AWS.
+Welcome to my GitHub! I'm passionate about building scalable and secure cloud infrastructure, implementing robust monitoring solutions, designing enterprise-grade architectures and AI set up on AWS.
 
-- 🧑‍💻 **Senior Java Backend Developer** with **8+ years** of experience building and supporting high-load, highly
-  available production systems, specializing in cloud-native development with Java and Spring Boot.
 - ☁️ **AWS Cloud Engineer** designing and deploying scalable, highly available, and secure cloud infrastructure using
   **Terraform** and **GitHub Actions** CI/CD.
 - 🧱 Hands-on projects cover **Multi-AZ architectures, Auto Scaling, Microservices, Serverless/Event-Driven solutions
   with Lambda and AI on AWS**.
+- 🧑‍💻 **Senior Java Backend Developer** with **8+ years** of experience building and supporting high-load, highly
+  available production systems, specializing in cloud-native development with Java and Spring Boot.
 - 📍 Based in Québec City, Canada · 🗣️ Bilingual French/English
 
 ---
 
 ## 🛠️ Tech Stack & Skills
 
+- **Cloud Platforms:** Core AWS services, Cloud Security
+- **Infrastructure as Code**: Terraform, Policy as Code (Checkov, Open Policy Agent), Implementing Service Control Policies, Stack drift detection and automated remediation, Infrastructure monitoring and alerting
+- **Observability & Monitoring**: CloudWatch, CloudTrail, X-Ray
+- **Architecture:** Microservices, Containerization, Serverless, Distributed Systems (Event-Driven)
 - **Programming languages:** Java 21+, Python
 - **Frameworks:** Spring Boot 3+
 - **Java AI Backend:** LangChain4j, Spring Boot AI and Amazon Bedrock
 - **Data Management:** SQL/NoSQL, RDBMS, MongoDB, Amazon DynamoDB
 - **Build Tools:** Maven, Gradle, CI/CD pipeline automation, Bash/Shell Scripting & Automation
-- **Cloud Platforms:** Core AWS services, AI & Cloud-Native Security, Security compliance and encryption enforcement
-- **Infrastructure as Code**: Terraform, Policy as Code (Checkov, Open Policy Agent), Implementing Service Control Policies, Stack drift detection and automated remediation, Infrastructure monitoring and alerting
-- **Messaging:** SNS, SQS, EventBridge
-- **Observability & Monitoring**: CloudWatch, CloudTrail, X-Ray, Application Signals, and distributed tracing
-- **Architecture:** Microservices, Containerization, Serverless, Distributed Systems (Event-Driven)
 
 ---
 
@@ -60,8 +59,8 @@ Welcome to my GitHub! I'm passionate about Building scalable and secure cloud in
   Docker, stored images in ECR and deployed them on ECS Fargate behind an Application Load Balancer, with service
   discovery, path-based routing and auto scaling | [GitHub]().
 - **Java & AWS Development:** Java + Amazon Database, Java + Amazon Serverless/Event-Driven, Java + Amazon
-  Containerization | [GitHub]().
-- **AI integration & Cloud-Native Security:** Java AI Backend — LangChain4j & Spring Boot AI, AI on AWS — Amazon Bedrock | [GitHub]().
+  Containerization, Java AI Backend — LangChain4j, Spring Boot AI and Amazon Bedrock | [GitHub]().
+- **GRC & Cloud Security:** Security in depth and compliance — Access & Identity, Risk assessment, Audits & Governance | [GitHub]().
 - **Production-grade Disaster Recovery Setups:** Designed and tested a multi-Region disaster recovery solution using AWS
   Backup, cross-Region S3 and RDS replication, Route 53 health checks and automated failover, meeting defined RTO and
   RPO targets for a critical application | [GitHub]().
