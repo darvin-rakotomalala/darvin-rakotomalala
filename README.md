@@ -3,7 +3,7 @@
 <h1 align="center">Hi there 👋, I'm Darvin</h1>
 
 <p align="center">
-  <i>AWS Cloud Engineer · Cloud Security · Senior Java Backend Developer</i>
+  <i>AWS Cloud & Security Consultant · Senior Java Spring Boot Developer · AI on AWS</i>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@ Welcome to my GitHub! I'm passionate about building scalable and secure cloud in
 - ☁️ **AWS Cloud Engineer** designing and deploying scalable, highly available, and secure cloud infrastructure using
   **Terraform** and **GitHub Actions** CI/CD.
 - 🧱 Hands-on projects cover **Multi-AZ architectures, Auto Scaling, Microservices, Serverless/Event-Driven solutions
-  with Lambda and AI on AWS**.
+  with Lambda and GRC & Cloud Security**.
 - 🧑‍💻 **Senior Java Backend Developer** with **8+ years** of experience building and supporting high-load, highly
   available production systems, specializing in cloud-native development with Java and Spring Boot.
 - 📍 Based in Québec City, Canada · 🗣️ Bilingual French/English
