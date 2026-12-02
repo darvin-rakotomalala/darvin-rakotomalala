@@ -59,7 +59,7 @@ Welcome to my GitHub! I'm passionate about building scalable and secure cloud in
   discovery, path-based routing and auto scaling | [GitHub]().
 - **Java & AWS Development:** Java + Amazon Database, Java + Amazon Serverless/Event-Driven, Java + Amazon
   Containerization, Java AI Backend — LangChain4j, Spring Boot AI and Amazon Bedrock | [GitHub]().
-- **GRC & Cloud Security:** Security in depth and compliance — Access & Identity, Risk assessment, Audits & Governance | [GitHub]().
+- **GRC & Cloud Security:** Security in depth and compliance — Access & Identity, Risk Assessment, Audits & Governance | [GitHub]().
 - **Production-grade Disaster Recovery Setups:** Designed and tested a multi-Region disaster recovery solution using AWS
   Backup, cross-Region S3 and RDS replication, Route 53 health checks and automated failover, meeting defined RTO and
   RPO targets for a critical application | [GitHub]().
