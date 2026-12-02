@@ -3,7 +3,7 @@
 <h1 align="center">Hi there 👋, I'm Darvin</h1>
 
 <p align="center">
-  <i>AWS Cloud & Security Consultant · Senior Java Spring Boot Developer · AI on AWS</i>
+  <i>AWS Cloud & Security Consultant · Senior Java Spring Boot Developer</i>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@ Welcome to my GitHub! I'm passionate about building scalable and secure cloud in
 - ☁️ **AWS Cloud Engineer** designing and deploying scalable, highly available, and secure cloud infrastructure using
   **Terraform** and **GitHub Actions** CI/CD.
 - 🧱 Hands-on projects cover **Multi-AZ architectures, Auto Scaling, Microservices, Serverless/Event-Driven solutions
-  with Lambda and GRC & Cloud Security**.
+  with Lambda, Disaster Recovery and Cloud Security**.
 - 🧑‍💻 **Senior Java Backend Developer** with **8+ years** of experience building and supporting high-load, highly
   available production systems, specializing in cloud-native development with Java and Spring Boot.
 - 📍 Based in Québec City, Canada · 🗣️ Bilingual French/English
@@ -31,14 +31,13 @@ Welcome to my GitHub! I'm passionate about building scalable and secure cloud in
 ## 🛠️ Tech Stack & Skills
 
 - **Cloud Platforms:** Core AWS services, Cloud Security
-- **Infrastructure as Code**: Terraform, Policy as Code (Checkov, Open Policy Agent), Implementing Service Control Policies, Stack drift detection and automated remediation, Infrastructure monitoring and alerting
-- **Observability & Monitoring**: CloudWatch, CloudTrail, X-Ray
-- **Architecture:** Microservices, Containerization, Serverless, Distributed Systems (Event-Driven)
+- **Infrastructure as Code**: Terraform, Policy as Code (Checkov, Open Policy Agent), Implementing Service Control Policies, Stack drift detection and automated remediation, Infrastructure observability, monitoring and alerting
+- **Architecture:** Microservices, Containerization, Serverless, Distributed Systems (Event-Driven), Disaster Recovery
 - **Programming languages:** Java 21+, Python
 - **Frameworks:** Spring Boot 3+
 - **Java AI Backend:** LangChain4j, Spring Boot AI and Amazon Bedrock
 - **Data Management:** SQL/NoSQL, RDBMS, MongoDB, Amazon DynamoDB
-- **Build Tools:** Maven, Gradle, CI/CD pipeline automation, Bash/Shell Scripting & Automation
+- **Build Tools:** Maven, Gradle, CI/CD pipeline automation, Bash/Shell/Python Scripting & Automation
 
 ---
 
