@@ -30,7 +30,7 @@ Welcome to my GitHub! I'm passionate about building scalable and secure cloud in
 
 ## 🛠️ Tech Stack & Skills
 
-- **Cloud Platforms:** Core AWS services, Cloud Security
+- **Cloud Platforms:** Core AWS services, Cloud Security & Compliance 
 - **Infrastructure as Code**: Terraform, Policy as Code (Checkov, Open Policy Agent), Implementing Service Control Policies, Stack drift detection and automated remediation, Infrastructure observability/monitoring and alerting
 - **Architecture:** Microservices, Containerization, Serverless, Distributed Systems (Event-Driven), Disaster Recovery
 - **Programming languages:** Java 21+, Python
