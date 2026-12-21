@@ -21,7 +21,7 @@ Welcome to my GitHub! I'm passionate about building scalable and secure cloud in
 - ☁️ **AWS Cloud Engineer** designing and deploying scalable, highly available, and secure cloud infrastructure using
   **Terraform** and **GitHub Actions** CI/CD.
 - 🧱 Hands-on projects cover **Multi-AZ architectures, Auto Scaling, Microservices, Serverless/Event-Driven solutions
-  with Lambda, Disaster Recovery and Cloud Security**.
+  with Lambda, Disaster Recovery and Security & Compliance**.
 - 🧑‍💻 **Senior Java Backend Developer** with **8+ years** of experience building and supporting high-load, highly
   available production systems, specializing in cloud-native development with Java and Spring Boot.
 - 📍 Based in Québec City, Canada · 🗣️ Bilingual French/English
@@ -59,7 +59,7 @@ Welcome to my GitHub! I'm passionate about building scalable and secure cloud in
   discovery, path-based routing and auto scaling | [GitHub]().
 - **Java & AWS Development:** Java + Amazon Database, Java + Amazon Serverless/Event-Driven, Java + Amazon
   Containerization, Java AI Backend — LangChain4j, Spring Boot AI and Amazon Bedrock | [GitHub]().
-- **Cloud Security:** Security in depth and compliance — Access & Identity, Risk Assessment, Audits & Governance | [GitHub]().
+- **Cloud Security:** Security in depth and Compliance — Access & Identity, Risk Assessment, Audits & Governance | [GitHub]().
 - **Production-grade Disaster Recovery:** Designed and tested a multi-Region disaster recovery solution using AWS
   Backup, cross-Region S3 and RDS replication, Route 53 health checks and automated failover, meeting defined RTO and
   RPO targets for a critical application | [GitHub]().
