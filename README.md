@@ -20,8 +20,7 @@ Welcome to my GitHub! I'm passionate about building scalable and secure cloud in
 
 - ☁️ **AWS Cloud Engineer** designing and deploying scalable, highly available, and secure cloud infrastructure using
   **Terraform** and **GitHub Actions** CI/CD.
-- 🧱 Hands-on projects cover **Multi-AZ architectures, Auto Scaling, Microservices, Serverless/Event-Driven solutions
-  with Lambda, Disaster Recovery and Security & Compliance**.
+- 🧱 Hands-on projects cover **Multi-AZ architectures, Auto Scaling, Microservices, Serverless/Event-Driven, Disaster Recovery, Security & Compliance**.
 - 🧑‍💻 **Senior Java Backend Developer** with **8+ years** of experience building and supporting high-load, highly
   available production systems, specializing in cloud-native development with Java and Spring Boot.
 - 📍 Based in Québec City, Canada · 🗣️ Bilingual French/English
@@ -31,7 +30,7 @@ Welcome to my GitHub! I'm passionate about building scalable and secure cloud in
 ## 🛠️ Tech Stack & Skills
 
 - **Cloud Platforms:** Core AWS services, Cloud Security & Compliance 
-- **Infrastructure as Code**: Terraform, Policy as Code (Checkov, Open Policy Agent), Implementing Service Control Policies, Stack drift detection and automated remediation, Infrastructure observability/monitoring and alerting
+- **Infrastructure as Code**: Terraform, Policy as Code (Checkov, Open Policy Agent), Implementing Service Control Policies, Compliance-as-Code, Stack drift detection and automated remediation, Infrastructure observability/monitoring and alerting
 - **Architecture:** Microservices, Containerization, Serverless, Distributed Systems (Event-Driven), Disaster Recovery
 - **Programming languages:** Java 21+, Python
 - **Frameworks:** Spring Boot 3+
@@ -68,7 +67,7 @@ Welcome to my GitHub! I'm passionate about building scalable and secure cloud in
 
 ## 📬 Let's Connect
 
-Have an **AWS infrastructure** or **Java Spring Boot** or **both** project in mind? Get in touch and let's discuss how I
+Have an **AWS workload** or **Java Spring Boot** or **both** project in mind? Get in touch and let's discuss how I
 can help.
 
 - 🌐 [cloudwithdarvin.com](https://cloudwithdarvin.com)
