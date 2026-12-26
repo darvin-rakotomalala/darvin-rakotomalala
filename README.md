@@ -3,7 +3,7 @@
 <h1 align="center">Hi there 👋, I'm Darvin</h1>
 
 <p align="center">
-  <i>AWS Cloud & Security Consultant · Senior Java Spring Boot Developer</i>
+  <i>AWS Cloud Consultant · Security & Compliance · Java Developer</i>
 </p>
 
 <p align="center">
