@@ -3,7 +3,7 @@
 <h1 align="center">Hi there 👋, I'm Darvin</h1>
 
 <p align="center">
-  <i>AWS Cloud Consultant · Security & Compliance · Java Developer</i>
+  <i>AWS Cloud Consultant · Security & Identity · Java Developer</i>
 </p>
 
 <p align="center">
@@ -58,7 +58,7 @@ Welcome to my GitHub! I'm passionate about building scalable and secure cloud in
   discovery, path-based routing and auto scaling | [GitHub]().
 - **Java & AWS Development:** Java + Amazon Database, Java + Amazon Serverless/Event-Driven, Java + Amazon
   Containerization, Java AI Backend — LangChain4j, Spring Boot AI and Amazon Bedrock | [GitHub]().
-- **Cloud Security:** Security in depth and Compliance — Access & Identity, Risk Assessment, Audits & Governance | [GitHub]().
+- **Cloud Security:** Security in depth, Identity and Compliance — Access & Identity, Risk Assessment, Audits & Governance | [GitHub]().
 - **Production-grade Disaster Recovery:** Designed and tested a multi-Region disaster recovery solution using AWS
   Backup, cross-Region S3 and RDS replication, Route 53 health checks and automated failover, meeting defined RTO and
   RPO targets for a critical application | [GitHub]().
